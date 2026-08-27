@@ -1,5 +1,8 @@
-### Normal User
+# Casos de Uso (User-Driven Requirements)
 
+## Normal User
+
+### Registro e login
 - [ ] O usuário pode se registrar no sistema.
 
 
@@ -13,10 +16,16 @@
 3. conta comercial para ser criada junta.
 
 ---
+- [ ] O usuário deve poder se cadastrar comercialmente no sistema.
+- Ele já deve estar autenticado para isso
+- Ele não pode criar duas contas para uma mesma conta normal
+---
 - [ ] O usuário pode entrar no sistema.
 - Deve Enviar seu Email e Senha
 - Estar ativo e existir no sistema
----
+
+### Manipulação de conta pessoal
+
 - [ ] O usuário pode pegar suas próprias informações se estiver autenticado
 - Entre elas:
 1. Nome
@@ -36,11 +45,9 @@
 - [ ] O usuário deve poder editar seus endereços
 ---
 - [ ] O usuário deve poder editar seus documentos
----
-- [ ] O usuário deve poder cancelar uma compra não concluída
----
-- [ ] O usuário deve poder cancelar um serviço não concluído
----
+
+### Ações
+
 - [ ] O usuário deve poder realizar compras
 - No mínimo, um produto;
 - Quantidade mínima de produtos é 1.
@@ -56,3 +63,12 @@
 - [ ] O usuário deve poder denunciar um produto
 ---
 - [ ] O usuário deve poder denunciar um serviço
+---
+- [ ] O usuário deve poder cancelar uma compra não concluída
+---
+- [ ] O usuário deve poder cancelar um serviço não concluído
+
+## Commercial User
+
+### Ações
+- [ ] O usuário comercial pode postar produtos.
