@@ -72,3 +72,15 @@
 
 ### Ações
 - [ ] O usuário comercial pode postar produtos.
+- Ele deve conter:
+- Valor
+- Título
+- Descrição
+- Imagem
+---
+- [ ] O usuário comercial pode modificar seus produtos.
+---
+- [ ] O usuário comercial pode desativar seus produtos.
+---
+- [ ] O usuário comercial pode apagar seus produtos.
+---
