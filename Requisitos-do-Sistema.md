@@ -72,6 +72,7 @@
 
 ### Ações
 - [ ] O usuário comercial pode postar produtos.
+
 - Ele deve conter:
 - Valor
 - Título
@@ -82,5 +83,28 @@
 ---
 - [ ] O usuário comercial pode desativar seus produtos.
 ---
-- [ ] O usuário comercial pode apagar seus produtos.
+- [ ] O usuário comercial pode deletar seus produtos.
 ---
+- [ ] O usuário comercial pode criar serviços.
+- Dentre os dados requeridos/opcionais:
+- Título
+- Descrição
+- Opções daquele serviço (serviço comum, premium etc)
+Dentro das opções, ele deve enviar as seguintes informações:
+- Título
+- Descrição
+- Preço
+---
+- [ ] O usuário comercial pode modificar seus serviços.
+---
+- [ ] O usuário comercial pode desativar seus serviços.
+---
+- [ ] O usuário comercial pode apagar seus serviços.
+---
+# Não Casos de Uso
+
+## Compras
+
+### Comportamentos
+
+- [ ] A compra não pode mudar de valor após um ou mais dos produtos mudarem de valor após ela ter sido realizada.
